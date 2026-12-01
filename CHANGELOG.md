@@ -17,3 +17,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 ### Security
 
 - The development lock moves virtualenv to 21.14.13, which fixes PYSEC-2026-4402 (GHSA-cx6f-vjhg-g3cc, CVE-2026-115586): its bash activation script could copy an unescaped `--prompt` value into PS1. virtualenv is a transitive development tool only. The dependency receipt records the new wheel, its metadata and the dependency edge that selects it, and every pinned digest follows the changed files. No other package moves.
+
+### Changed
+
+- The open Dependabot updates are adopted: the development lock moves markdown to 3.11.3, pytest to 9.2.0, reuse to 6.3.0, types-pyyaml to 6.0.12.20261113 and zizmor to 1.32.0; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
