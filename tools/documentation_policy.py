@@ -21,7 +21,7 @@ SELECTED_INPUTS = {
     "mkdocs.yml": "57c1b1e2e46a5f112dd0f80f61cd6cf8f0de4d1c60dd7f52b6029373c03a4497",
     "tools/documentation_hooks.py": "c1a1bc35dcfbdc35c47d92d2ca01064e9153b56edd3503ec435e6c45898a4748",
     "CITATION.cff": "59594f3b42ce211374eda4a1a57a6a6f5288f124a32b461be2a23960016e50e8",
-    ".zenodo.json": "aae91d495ffa7b1e4da8b4c2b568f12a01150334867522407be80dd6baf3990e",
+    ".zenodo.json": "21c619c76a490ae90ce910da052037c8b164f69ed5ed786f07e2e686745987b9",
 }
 ROOT_DOCUMENTS = frozenset(
     {
