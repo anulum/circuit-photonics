@@ -20,6 +20,7 @@ CIRCUIT-PHOTONICS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-photonics)](https://api.reuse.software/info/github.com/anulum/circuit-photonics)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17588/badge)](https://www.bestpractices.dev/projects/17588)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984874.svg)](https://doi.org/10.5281/zenodo.24984874)
 
 Circuit Photonics is being built as the conditional specialist repository for integrated silicon and silicon-nitride photonic circuits — executing `gdsfactory` waveguide layout and bend-curvature design-rule checks, separate-process `Meep` finite-difference time-domain verification, coupled 3D thermo-optic crosstalk sign-off and `sax` statistical wavelength/phase corner sweeps — completely deterministically without requiring AI. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed photonic layout builder, FDTD verification runner, S-matrix corner analyser or qualified record schema.
 
@@ -84,7 +85,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
