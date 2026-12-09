@@ -20,18 +20,18 @@
     },
     {
       "repo": "astral-sh/setup-uv",
-      "selected_tag": "v10.4.0",
-      "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
+      "selected_tag": "v10.4.2",
+      "commit": "36300bab3f61b84e19f32b6bd26b7897f3c7e951",
       "action_path": "action.yml",
-      "action_sha256": "19a6a5262318d8cb18cc75c53f319a53c54101e9ff77639fb60de4f466be6c12",
+      "action_sha256": "7f1f55cc9f6051584ac028fa01e8ca9d8d043fe8bab5b12ace244edb334a7f7f",
       "licence": {
         "path": "LICENSE",
         "spdx_id": "MIT",
         "sha256": "933c6b13611b145de8fc8016281b2733e4a38c66f431de5bf48ed89b42af164b",
         "bytes": 1083
       },
-      "source_url": "https://github.com/astral-sh/setup-uv/tree/1db35dd8eee11c5894872e0b383ae6c406cf738d",
-      "action_bytes": 5104
+      "source_url": "https://github.com/astral-sh/setup-uv/tree/36300bab3f61b84e19f32b6bd26b7897f3c7e951",
+      "action_bytes": 5107
     },
     {
       "repo": "github/codeql-action",
@@ -76,9 +76,9 @@
     "archive_downloaded_or_executed": false
   },
   "uv_archive": {
-    "version": "0.13.4",
-    "bytes": 16653835,
-    "github_release_digest": "sha256:2b428396f12572d4429cf210ca234dd599a33b3af0958a4d5ed569d63e3f344f"
+    "version": "0.13.12",
+    "bytes": 17324785,
+    "github_release_digest": "sha256:0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee"
   },
   "scorecard_image": {
     "source_commit": "fa7117db83c52d787ae5a89f350999701505d78e",
@@ -91,9 +91,9 @@
     "image_executed": false
   },
   "python_manifest": {
-    "source": "https://github.com/astral-sh/uv/blob/7456b60bc6bc348e13e06e3691bf08e78d3aef54/crates/uv-python-managed/download-metadata.json",
-    "bytes": 3476560,
-    "sha256": "8944c7c672f6b2cab3d03305a06daec71babe491cd77ec4c0bbf4a0f6d286c18",
+    "source": "https://github.com/astral-sh/uv/blob/093e301bd35d6fa65f4d3498389c8b13478cdd72/crates/uv-python-managed/download-metadata.json",
+    "bytes": 3841164,
+    "sha256": "ceb01bdf95116b8d160e49e7ca9b59b15c3d814c0f4366a1d0896a3d9f6f0418",
     "selected_python": "3.13.16",
     "selected_linux_x86_64_sha256": "d0080766b6b74aeb81e1949ef0d9a20e6c17f7b160fb295a69b936ccb17660be"
   },
