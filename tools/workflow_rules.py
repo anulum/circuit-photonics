@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-PROVENANCE_SHA256 = "b7bcbf2c5b5b18c6fc73cfb707f034fdeba4909e9fb9dc4b68da12318bb209e6"
+PROVENANCE_SHA256 = "25bdb930976dba582739e726261d7c5349e6b2c243799a0768663c3ca1ccd882"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -45,7 +45,7 @@ PAGES_JOB: dict[str, object] = {
 }
 SCORECARD = (
     "docker://ghcr.io/ossf/scorecard-action@sha256:"
-    "1e1481c65fc2407d3fd6ab18a23c741eb4d1c0d9359ebafc4b3ab13aa61d8627"
+    "7a62770a1e88f3bcaed20cbf9a57206c6531eb77653e415ca3c3c6e8d140877b"
 )
 UV_CHECKSUM = "5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
 MAX_BYTES = 262_144
@@ -90,7 +90,7 @@ APPROVED_OPERATIONS: dict[str, list[tuple[str, str]]] = {
         ("uses", "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"),
         (
             "uses",
-            "docker://ghcr.io/ossf/scorecard-action@sha256:1e1481c65fc2407d3fd6ab18a23c741eb4d1c0d9359ebafc4b3ab13aa61d8627",
+            "docker://ghcr.io/ossf/scorecard-action@sha256:7a62770a1e88f3bcaed20cbf9a57206c6531eb77653e415ca3c3c6e8d140877b",
         ),
     ],
     "security-audit.yml": [

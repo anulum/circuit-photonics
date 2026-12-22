@@ -21,6 +21,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Changed
 
+- The Scorecard analysis uses the action's image 2.6.0 instead of 2.5.0, with Scorecard 5.7.0.
 - The development interpreter moves from CPython 3.13.16 to 3.13.18, and the supported range starts there. The interpreter that the tests must see refused moves from 3.12.14 to 3.12.16.
 - The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Photonics", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves markdown to 3.11.3, pytest to 9.2.0, reuse to 6.3.0, types-pyyaml to 6.0.12.20261113 and zizmor to 1.32.0; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.

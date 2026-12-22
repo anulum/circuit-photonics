@@ -51,20 +51,20 @@
     },
     {
       "repo": "ossf/scorecard-action",
-      "selected_tag": "v2.5.0",
-      "annotated_tag": "46dc3187a971a9febf3aeb7f94ccde489f7bb46a",
-      "commit": "fa7117db83c52d787ae5a89f350999701505d78e",
+      "selected_tag": "v2.6.0",
+      "annotated_tag": "56eaeac26fc540dfface1f07f79b9426f1956b4d",
+      "commit": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
       "action_path": "action.yaml",
-      "action_bytes": 1942,
-      "action_sha256": "e29ff3df3b1bec5781637ccdf0daa71f69e32b8162572fd79ec896f733786437",
+      "action_bytes": 2472,
+      "action_sha256": "af98273567181f22805d571327da68cde1a1b3123daf2de9c60ba9cb4d500f4a",
       "licence": {
         "path": "LICENSE",
         "spdx_id": "Apache-2.0",
         "bytes": 11356,
         "sha256": "146e65261c0431842c628d0274edaf3055cafc8d9b10d68250636f213ad4a171"
       },
-      "source_url": "https://github.com/ossf/scorecard-action/tree/fa7117db83c52d787ae5a89f350999701505d78e",
-      "transitive_image_tag": "ghcr.io/ossf/scorecard-action:v2.5.0",
+      "source_url": "https://github.com/ossf/scorecard-action/tree/23f22cd43608bae7a1f1fa2603d7314dee9538a5",
+      "transitive_image_tag": "ghcr.io/ossf/scorecard-action:v2.6.0",
       "transitive_image_digest_qualified": false
     },
     {
@@ -111,11 +111,11 @@
     "github_release_digest": "sha256:5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
   },
   "scorecard_image": {
-    "source_commit": "fa7117db83c52d787ae5a89f350999701505d78e",
+    "source_commit": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
     "registry": "ghcr.io/ossf/scorecard-action",
-    "tag": "v2.5.0",
-    "linux_amd64_digest": "sha256:1e1481c65fc2407d3fd6ab18a23c741eb4d1c0d9359ebafc4b3ab13aa61d8627",
-    "config_digest": "sha256:f1089e60d1f2cb85fe00314a227ef70df780c8b148e54d4a3b782098d4187a90",
+    "tag": "v2.6.0",
+    "linux_amd64_digest": "sha256:7a62770a1e88f3bcaed20cbf9a57206c6531eb77653e415ca3c3c6e8d140877b",
+    "config_digest": "sha256:c9784515bdbb9647e0f883e81827b87e9c3eb0411295ad1153a06ccb13888635",
     "source_revision_label_matches": true,
     "layers_downloaded": false,
     "image_executed": false
