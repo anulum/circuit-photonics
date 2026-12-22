@@ -13,6 +13,7 @@ CIRCUIT-PHOTONICS — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ CIRCUIT-PHOTONICS — repository foundation
 3. **Migration of generic optical layer and FDTD modules** from SC-NeuroCore under split gates.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - public activation and release.
 
 No availability date is promised. No performance, yield or productivity gain is promised either.

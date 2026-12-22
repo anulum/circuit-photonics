@@ -31,6 +31,7 @@ Circuit Photonics is part of the **SC Neuromorphic Computing Systems** group (SC
 </p>
 
 **What does not exist yet:**
+
 - a waveguide layout generator, FDTD runner or photonic circuit corner analyser;
 - a registered runtime record schema;
 - any migrated optical module or photonic mask layout.
@@ -58,6 +59,7 @@ Circuit Photonics is part of the **SC Neuromorphic Computing Systems** group (SC
 **Capability registration and handoffs:** Registers under the specialist tool-profile manifest with Circuit Core, feeds photonic views and electro-optic S-matrix results to Circuit Physical, Circuit Assembly, Circuit Mixed-Signal and Circuit Acceptance, and receives generic photonic layer and FDTD modules split from SC-NeuroCore.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every photonic layout, FDTD and S-matrix corner step completes deterministically without machine learning.
 - Neural inverse-design geometry proposals are never accepted directly: every candidate geometry must pass separate-process `Meep` (`GPL-2.0`) 3D FDTD simulation, `gdsfactory` minimum-bend/width curvature DRC, 3D thermo-optic crosstalk checks and `sax` (`Apache-2.0`) statistical phase/wavelength corner sweeps.
 - `Meep` (`GPL-2.0`) executes strictly as a separate child process over file boundaries.
@@ -65,6 +67,7 @@ Circuit Photonics is part of the **SC Neuromorphic Computing Systems** group (SC
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -85,6 +88,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -118,6 +122,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

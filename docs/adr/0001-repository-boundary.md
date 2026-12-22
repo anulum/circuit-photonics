@@ -17,6 +17,7 @@ Optical neuromorphic and interconnect blocks obey curvilinear waveguide rules, w
 ## Decision
 
 **What Circuit Photonics owns:**
+
 - photonic view;
 - photonic result;
 
@@ -39,5 +40,6 @@ Optical neuromorphic and interconnect blocks obey curvilinear waveguide rules, w
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Photonics stays optional for purely electronic chips while giving electro-optic designs deterministic `gdsfactory`, `Meep` and `sax` verification;
 - electro-optic interface co-simulation connects cleanly through Circuit Mixed-Signal.

@@ -23,10 +23,12 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - photonic netlists, parametric cell parameters and inverse-design polygons;
 - foundry dispersion tables and thermal coupling maps.
 
 They grant no authority to:
+
 - sign off an inverse-designed polygon without full FDTD, curvature-DRC and statistical corner verification;
 - link `GPL` `Meep` libraries in-process;
 - release mask files or spend.

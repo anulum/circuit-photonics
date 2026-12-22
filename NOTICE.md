@@ -12,7 +12,7 @@ CIRCUIT-PHOTONICS — repository foundation
 
 Circuit Photonics is maintained by ANULUM. Concepts © 1996–2026 Miroslav Šotek; code © 2020–2026 Miroslav Šotek. ORCID: 0009-0009-3560-0851.
 
-Source is licensed under [AGPL-3.0-or-later](LICENSE). Commercial licensing is available through protoscience@anulum.li. Standard licence texts retain their original authorship.
+Source is licensed under [AGPL-3.0-or-later](LICENSE). Commercial licensing is available through <protoscience@anulum.li>. Standard licence texts retain their original authorship.
 
 The ANULUM and Fortis Studio branding assets retain their original attribution. External frameworks, tools, open photonic process design kits, electromagnetic and circuit-matrix libraries and future development distributions retain their own licences. A source licence does not grant rights to customer designs, confidential photonic foundry kits, proprietary grating or modulator cells, private optical measurements, signatures, credentials or trademarks beyond their stated terms.
 
