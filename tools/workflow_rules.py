@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-PROVENANCE_SHA256 = "7a4bb4418245799a943f6dcab4a0009533949ac57db2dfdaf9e402909842f894"
+PROVENANCE_SHA256 = "623cd07c9950f6d6d0e5f0e0698e3f85aec0bc24d6df3dab7f94952bc6e9e067"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -24,9 +24,9 @@ ROLES = {
 }
 CHECKOUT = "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
 SETUP_UV = "astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951"
-CODEQL_INIT = "github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934"
-CODEQL_ANALYZE = "github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934"
-UPLOAD_PAGES = "actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9"
+CODEQL_INIT = "github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c"
+CODEQL_ANALYZE = "github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c"
+UPLOAD_PAGES = "actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf"
 DEPLOY_PAGES = "actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346"
 PAGES_JOB: dict[str, object] = {
     "name": "Publish the validated documentation",
@@ -47,7 +47,7 @@ SCORECARD = (
     "docker://ghcr.io/ossf/scorecard-action@sha256:"
     "1e1481c65fc2407d3fd6ab18a23c741eb4d1c0d9359ebafc4b3ab13aa61d8627"
 )
-UV_CHECKSUM = "f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9"
+UV_CHECKSUM = "5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
 MAX_BYTES = 262_144
 
 
@@ -80,8 +80,8 @@ APPROVED_OPERATIONS: dict[str, list[tuple[str, str]]] = {
             "run",
             "mkdir -p .tool-cache/codeql\ncurl --fail --location --proto '=https' --tlsv1.2 --max-time 300 --output .tool-cache/codeql/bundle.tar.gz https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.2/codeql-bundle-linux64.tar.gz\nsha256sum --check --strict <<'CHECKSUM'\nf002864be6dd8d5d7bdb123aaf7291ec8e291012bd9f70b6d2362f730db52aeb  .tool-cache/codeql/bundle.tar.gz\nCHECKSUM\ntest \"$(wc -c < .tool-cache/codeql/bundle.tar.gz)\" -eq 692996129",
         ),
-        ("uses", "github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934"),
-        ("uses", "github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934"),
+        ("uses", "github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c"),
+        ("uses", "github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c"),
     ],
     "docs.yml": [*BASE_OPERATIONS, ("run", "make docs"), ("uses", UPLOAD_PAGES)],
     "pre-commit.yml": [*BASE_OPERATIONS, ("run", "make native-tools"), ("run", "make hook-check")],
@@ -154,7 +154,7 @@ def _action_valid(action: str, inputs: object) -> bool:
         return inputs == {"persist-credentials": False, "fetch-depth": 0}
     if action == SETUP_UV:
         return (
-            inputs.get("version") == "0.13.13"
+            inputs.get("version") == "0.14.0"
             and inputs.get("python-version") == "3.13.16"
             and inputs.get("checksum") == UV_CHECKSUM
             and inputs.get("python-arch") == "x86_64"

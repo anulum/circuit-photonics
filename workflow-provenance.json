@@ -35,9 +35,9 @@
     },
     {
       "repo": "github/codeql-action",
-      "selected_tag": "v4.39.5",
-      "annotated_tag": "e274593ecfcbcdc39c8f034978d84614cebcb71d",
-      "commit": "915412ff23e8b7659517e607487dbeae018f2934",
+      "selected_tag": "v4.39.7",
+      "annotated_tag": "faf3e3d1797bc5b1e86869552ce4a683cbc8d678",
+      "commit": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
       "action_path": "init/action.yml",
       "action_sha256": "1736c835aa095a368d943eeb451dfa01e841ef411490171668b13de57bfb6820",
       "licence": {
@@ -46,7 +46,7 @@
         "sha256": "3243761cbac07e6d169a5a2f4e7c25cc544da85248e735df74c3672e055cc87b",
         "bytes": 1063
       },
-      "source_url": "https://github.com/github/codeql-action/tree/915412ff23e8b7659517e607487dbeae018f2934",
+      "source_url": "https://github.com/github/codeql-action/tree/536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
       "action_bytes": 8911
     },
     {
@@ -69,17 +69,17 @@
     },
     {
       "repo": "actions/upload-pages-artifact",
-      "selected_tag": "v5.0.0",
-      "commit": "fc324d3547104276b827a68afc52ff2a11cc49c9",
+      "selected_tag": "v5.0.1",
+      "commit": "184611a949513b20f61dfa428290541c8711cfdf",
       "action_path": "action.yml",
-      "action_sha256": "f84e759011e0c497e696f5bce4ebb5fbe9bbdc5aea309b73795283fa139c1558",
+      "action_sha256": "e8ce828a4f2a0e500dc506bc03c706881dab7dc4b7cd527c7ea175c6c0ca6741",
       "licence": {
         "path": "LICENSE",
         "spdx_id": "MIT",
         "sha256": "b1bb6c1d76d90892ac4a9d1cca6380316df22671560c6cf4a5e298dcfa26bb4d",
         "bytes": 1069
       },
-      "source_url": "https://github.com/actions/upload-pages-artifact/tree/fc324d3547104276b827a68afc52ff2a11cc49c9",
+      "source_url": "https://github.com/actions/upload-pages-artifact/tree/184611a949513b20f61dfa428290541c8711cfdf",
       "action_bytes": 2895
     },
     {
@@ -106,9 +106,9 @@
     "archive_downloaded_or_executed": false
   },
   "uv_archive": {
-    "version": "0.13.13",
-    "bytes": 17316400,
-    "github_release_digest": "sha256:f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9"
+    "version": "0.14.0",
+    "bytes": 17300110,
+    "github_release_digest": "sha256:5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
   },
   "scorecard_image": {
     "source_commit": "fa7117db83c52d787ae5a89f350999701505d78e",
@@ -121,9 +121,9 @@
     "image_executed": false
   },
   "python_manifest": {
-    "source": "https://github.com/astral-sh/uv/blob/f213d1e48907decaf429002021f5f8a0c282c074/crates/uv-python-managed/download-metadata.json",
-    "bytes": 3841164,
-    "sha256": "ceb01bdf95116b8d160e49e7ca9b59b15c3d814c0f4366a1d0896a3d9f6f0418",
+    "source": "https://github.com/astral-sh/uv/blob/5fa93ac02c84eea0a6dd6eb672562b94d79a75a6/crates/uv-python-managed/download-metadata.json",
+    "bytes": 3978648,
+    "sha256": "1938af2abff3209664973c568757ac5c8be0d20edac54acbd8438cb19a52fd85",
     "selected_python": "3.13.16",
     "selected_linux_x86_64_sha256": "d0080766b6b74aeb81e1949ef0d9a20e6c17f7b160fb295a69b936ccb17660be"
   },
