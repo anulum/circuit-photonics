@@ -16,10 +16,12 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Security
 
+- The CodeQL analysis uses the command-line tool 2.27.7 instead of 2.27.2, which fixes GHSA-xxjw-29hm-5vc9. The workflow passes no credential to the tool. It downloads the Python bundle, 111 MB instead of 693 MB.
 - The development lock moves virtualenv to 21.14.13, which fixes PYSEC-2026-4402 (GHSA-cx6f-vjhg-g3cc, CVE-2026-115586): its bash activation script could copy an unescaped `--prompt` value into PS1. virtualenv is a transitive development tool only. The dependency receipt records the new wheel, its metadata and the dependency edge that selects it, and every pinned digest follows the changed files. No other package moves.
 
 ### Changed
 
+- The development interpreter moves from CPython 3.13.16 to 3.13.18, and the supported range starts there. The interpreter that the tests must see refused moves from 3.12.14 to 3.12.16.
 - The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Photonics", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves markdown to 3.11.3, pytest to 9.2.0, reuse to 6.3.0, types-pyyaml to 6.0.12.20261113 and zizmor to 1.32.0; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The open Dependabot updates are adopted: the development lock moves markdown to 3.11.4, types-pyyaml to 6.0.12.20261122 and zizmor to 1.33.1. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.

@@ -13,10 +13,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-PHOTONICS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
     "development_lock_sha256": "064eba643fc66f67d2bb2c9ef8b6fa26f89476a72e93df8177c22d4373b36182",
-    "supported_range": ">=3.13.16,<3.14"
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-PROVENANCE_SHA256 = "623cd07c9950f6d6d0e5f0e0698e3f85aec0bc24d6df3dab7f94952bc6e9e067"
+PROVENANCE_SHA256 = "b7bcbf2c5b5b18c6fc73cfb707f034fdeba4909e9fb9dc4b68da12318bb209e6"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -60,7 +60,7 @@ BASE_OPERATIONS: list[tuple[str, str]] = [
     ("uses", "astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951"),
     (
         "run",
-        "uv venv --python 3.13.16 .venv\nuv pip sync --require-hashes --build-constraints requirements-dev.txt --python .venv/bin/python requirements-dev.txt",
+        "uv venv --python 3.13.18 .venv\nuv pip sync --require-hashes --build-constraints requirements-dev.txt --python .venv/bin/python requirements-dev.txt",
     ),
 ]
 
@@ -69,7 +69,7 @@ APPROVED_OPERATIONS: dict[str, list[tuple[str, str]]] = {
         *BASE_OPERATIONS,
         (
             "run",
-            "uv venv --python 3.12.14 .tool-cache/python-rejection\nuv pip sync --require-hashes --python .tool-cache/python-rejection/bin/python requirements-rejection.txt",
+            "uv venv --python 3.12.16 .tool-cache/python-rejection\nuv pip sync --require-hashes --python .tool-cache/python-rejection/bin/python requirements-rejection.txt",
         ),
         ("run", "make native-tools"),
         ("run", "make ci"),
@@ -78,7 +78,7 @@ APPROVED_OPERATIONS: dict[str, list[tuple[str, str]]] = {
         *BASE_OPERATIONS,
         (
             "run",
-            "mkdir -p .tool-cache/codeql\ncurl --fail --location --proto '=https' --tlsv1.2 --max-time 300 --output .tool-cache/codeql/bundle.tar.gz https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.2/codeql-bundle-linux64.tar.gz\nsha256sum --check --strict <<'CHECKSUM'\nf002864be6dd8d5d7bdb123aaf7291ec8e291012bd9f70b6d2362f730db52aeb  .tool-cache/codeql/bundle.tar.gz\nCHECKSUM\ntest \"$(wc -c < .tool-cache/codeql/bundle.tar.gz)\" -eq 692996129",
+            "mkdir -p .tool-cache/codeql\ncurl --fail --location --proto '=https' --tlsv1.2 --max-time 300 --output .tool-cache/codeql/bundle.tar.zst https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.27.7/codeql-bundle-python-linux64.tar.zst\nsha256sum --check --strict <<'CHECKSUM'\nb64de518545115d428d2acce0f500bf9e34e29f29f92c782863cce59e4f290e8  .tool-cache/codeql/bundle.tar.zst\nCHECKSUM\ntest \"$(wc -c < .tool-cache/codeql/bundle.tar.zst)\" -eq 111376644",
         ),
         ("uses", "github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c"),
         ("uses", "github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c"),
@@ -155,7 +155,7 @@ def _action_valid(action: str, inputs: object) -> bool:
     if action == SETUP_UV:
         return (
             inputs.get("version") == "0.14.0"
-            and inputs.get("python-version") == "3.13.16"
+            and inputs.get("python-version") == "3.13.18"
             and inputs.get("checksum") == UV_CHECKSUM
             and inputs.get("python-arch") == "x86_64"
             and inputs.get("cache-local-path") == ".tool-cache/uv-cache"
@@ -183,7 +183,7 @@ def _action_valid(action: str, inputs: object) -> bool:
         return inputs == {
             "languages": "python",
             "build-mode": "none",
-            "tools": ".tool-cache/codeql/bundle.tar.gz",
+            "tools": ".tool-cache/codeql/bundle.tar.zst",
             "config": "paths:\n  - tools\n  - tests",
             "ram": 4096,
             "threads": 2,
@@ -283,7 +283,7 @@ def check_job_policy(name: str, job: object, *, aggregate: bool) -> list[Workflo
         strategy = job["strategy"]
         if not isinstance(strategy, dict) or strategy.get("fail-fast") is not False:
             reasons.append(WorkflowIssue(name, "matrix_cancels_evidence"))
-        if strategy != {"fail-fast": False, "matrix": {"python-version": ["3.13.16"]}}:
+        if strategy != {"fail-fast": False, "matrix": {"python-version": ["3.13.18"]}}:
             reasons.append(WorkflowIssue(name, "matrix_not_selected"))
     steps = job.get("steps")
     if not isinstance(steps, list) or not steps or len(steps) > 20:

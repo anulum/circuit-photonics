@@ -43,7 +43,7 @@
       "additionalProperties": false,
       "properties": {
         "actual_version": {
-          "const": "3.13.16"
+          "const": "3.13.18"
         },
         "design_baseline": {
           "const": "3.13"
@@ -52,7 +52,7 @@
           "const": "064eba643fc66f67d2bb2c9ef8b6fa26f89476a72e93df8177c22d4373b36182"
         },
         "supported_range": {
-          "const": ">=3.13.16,<3.14"
+          "const": ">=3.13.18,<3.14"
         }
       },
       "required": [

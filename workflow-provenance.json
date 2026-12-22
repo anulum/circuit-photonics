@@ -99,10 +99,10 @@
     }
   ],
   "codeql_bundle": {
-    "version": "2.27.2",
-    "archive": "codeql-bundle-linux64.tar.gz",
-    "bytes": 692996129,
-    "github_release_digest": "sha256:f002864be6dd8d5d7bdb123aaf7291ec8e291012bd9f70b6d2362f730db52aeb",
+    "version": "2.27.7",
+    "archive": "codeql-bundle-python-linux64.tar.zst",
+    "bytes": 111376644,
+    "github_release_digest": "sha256:b64de518545115d428d2acce0f500bf9e34e29f29f92c782863cce59e4f290e8",
     "archive_downloaded_or_executed": false
   },
   "uv_archive": {
@@ -124,24 +124,24 @@
     "source": "https://github.com/astral-sh/uv/blob/5fa93ac02c84eea0a6dd6eb672562b94d79a75a6/crates/uv-python-managed/download-metadata.json",
     "bytes": 3978648,
     "sha256": "1938af2abff3209664973c568757ac5c8be0d20edac54acbd8438cb19a52fd85",
-    "selected_python": "3.13.16",
-    "selected_linux_x86_64_sha256": "d0080766b6b74aeb81e1949ef0d9a20e6c17f7b160fb295a69b936ccb17660be"
+    "selected_python": "3.13.18",
+    "selected_linux_x86_64_sha256": "ff74eb4cbfedf13968cb04545b4626bbcd1c05bf976f7dbaa625cb5143ef44b7"
   },
   "residuals": [
     "Hosted ubuntu-24.04 image and runner service are maintained externally; no hosted run is qualified.",
     "Official setup-uv action uses service/cache resolution; exact release checksum and package locks remain mandatory.",
     "CodeQL and Scorecard service settings and real hosted executions remain unqualified.",
-    "Local CPython 3.13.16 uses the separately recorded original source observation. Updated uv selects a newer standalone build of that same version for a fresh bootstrap; neither runtime byte equivalence nor hosted execution is qualified.",
+    "Local CPython 3.13.18 uses the separately recorded original source observation. Updated uv selects a newer standalone build of that same version for a fresh bootstrap; neither runtime byte equivalence nor hosted execution is qualified.",
     "GitHub Pages service settings (workflow build type, the github-pages environment) are maintained externally; the upload-pages-artifact composite action runs its own pinned actions/upload-artifact v7.0.0 (bbbca2ddaa5d8feaa63e36b76fdaad77386f024f)."
   ],
   "workflow_definitions_prepared": true,
   "complete_pipeline_wiring_qualified": false,
   "hosted_run_qualified": false,
   "local_python_source_observation": {
-    "source": "https://github.com/astral-sh/uv/blob/0.12.22/crates/uv-python/download-metadata.json",
-    "bytes": 3333232,
-    "sha256": "264e857a56e5f057f313c5ca49714706ab06142941ffd90cca1062c678d3288a",
-    "selected_python": "3.13.16",
-    "selected_linux_x86_64_sha256": "ffcb50e716789d1a6e1db5e745d4d194ac8ed9b015ccf5eabcaccb179a25e4a8"
+    "source": "https://github.com/astral-sh/uv/blob/0.13.7/crates/uv-python-managed/download-metadata.json",
+    "bytes": 3795096,
+    "sha256": "81372e1cbff3dd87a786674ef00e01b3743638e3d8e58117d73e32a8e11eae05",
+    "selected_python": "3.13.18",
+    "selected_linux_x86_64_sha256": "df15fe60d3ff55bf9dcf25824b5572756bb8816ff93865a273d3301d7066a8b7"
   }
 }
